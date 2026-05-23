@@ -1,0 +1,135 @@
+:root{--green:#2bb673;--dark:#12372a;--cream:#fff7dc;--blue:#4aa3df;--orange:#ffb547}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#bdeecf;color:var(--dark);overflow:hidden}button{font:inherit;cursor:pointer}.screen{display:none;width:100vw;height:100vh;padding:24px;background:linear-gradient(180deg,#d8f8db,#a7e6c0)}.screen.active{display:block}#home{background:url('Asset/Sfondi/ecoschool.png') center/cover no-repeat}.heroPanel{display:flex;align-items:center;gap:24px;max-width:980px;margin:24px auto;padding:26px 34px;background:rgba(255,255,255,.86);border-radius:34px;box-shadow:0 16px 45px rgba(0,0,0,.18);backdrop-filter:blur(6px)}.logoHero{width:190px;max-height:210px;object-fit:contain}.heroPanel h1{font-size:76px;line-height:.9;margin:0;color:#15935b;text-shadow:0 4px #fff}.heroPanel p{font-size:24px;margin:14px 0 0}.menuGrid{max-width:760px;margin:30px auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}.bigBtn,.smallBtn{border:0;border-radius:22px;padding:18px 24px;background:var(--green);color:white;font-weight:800;box-shadow:0 8px 0 #188956,0 16px 25px rgba(0,0,0,.2);transition:.12s}.bigBtn:hover,.smallBtn:hover{transform:translateY(-2px)}.bigBtn:active,.smallBtn:active{transform:translateY(5px);box-shadow:0 3px 0 #188956}.bigBtn{font-size:28px}.secondary{background:var(--blue);box-shadow:0 8px 0 #227ab3}.ghost{background:var(--orange);box-shadow:0 8px 0 #d8871c}.progressBox{max-width:760px;margin:0 auto;background:rgba(255,255,255,.88);border-radius:24px;padding:18px 22px}.bar{height:18px;background:#d4eee3;border-radius:99px;overflow:hidden;margin-top:10px}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#21aa64,#ffe15c)}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.9);border-radius:24px;padding:12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.15)}.smallBtn{padding:10px 16px;border-radius:14px;font-size:16px}.topbar small{display:block;color:#4d705f}.hud{display:flex;gap:18px;font-size:20px}#playArea{position:relative;height:calc(100vh - 216px);margin:14px 0;border-radius:30px;overflow:hidden;background-size:cover;background-position:center;box-shadow:inset 0 0 0 4px rgba(255,255,255,.55)}#heroImg{position:absolute;left:28px;bottom:12px;width:150px;max-height:190px;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(0,0,0,.25))}.waste{position:absolute;width:108px;height:108px;border-radius:24px;background:rgba(255,255,255,.86);padding:8px;box-shadow:0 10px 22px rgba(0,0,0,.24);user-select:none;touch-action:none;display:flex;align-items:center;justify-content:center;transition:transform .12s}.waste img{max-width:100%;max-height:100%;pointer-events:none}.waste:hover{transform:scale(1.04)}#feedback{position:absolute;left:50%;top:20px;transform:translateX(-50%);font-size:30px;font-weight:900;text-align:center;padding:12px 24px;border-radius:22px;background:rgba(255,255,255,.9);opacity:0;transition:.2s}#feedback.show{opacity:1}#bins{height:98px;display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}.bin{position:relative;border:4px solid transparent;border-radius:24px;background:rgba(255,255,255,.86);display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 10px 22px rgba(0,0,0,.15)}.bin.dragover{border-color:#ffe15c;transform:scale(1.02)}.bin img{height:82px;object-fit:contain}.bin b{font-size:18px;text-transform:uppercase}.panelScreen{overflow:auto;background:url('Asset/Sfondi/ecocity.png') center/cover fixed no-repeat}.panelScreen>h2,.panelScreen>p,.rules{max-width:980px;margin:18px auto;background:rgba(255,255,255,.9);border-radius:24px;padding:18px 24px}.panelScreen h2{font-size:44px;color:#15935b}.cardGrid{max-width:1180px;margin:18px auto 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}.card{min-height:210px;background:rgba(255,255,255,.92);border-radius:24px;padding:14px;text-align:center;box-shadow:0 12px 28px rgba(0,0,0,.16);position:relative}.card.locked{filter:grayscale(1);opacity:.55}.card img{height:120px;max-width:100%;object-fit:contain}.card b{display:block}.tag{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:99px;background:#e2f4ec;font-weight:800}.factoryHero{text-align:center}.factoryHero img{max-height:210px;max-width:90%;object-fit:contain}.winModal{position:fixed;inset:0;background:rgba(13,45,31,.65);display:flex;align-items:center;justify-content:center;z-index:20}.modalBox{width:min(560px,92vw);background:#fff7dc;border-radius:34px;padding:30px;text-align:center;box-shadow:0 20px 80px rgba(0,0,0,.35)}.modalBox h2{font-size:44px;margin:0;color:#15935b}.modalBox img{max-height:160px;max-width:80%;object-fit:contain}.modalActions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px}@media(max-width:800px){.heroPanel h1{font-size:48px}.logoHero{width:130px}.menuGrid{grid-template-columns:1fr}.hud{font-size:16px;gap:8px}.bin b{display:none}.waste{width:88px;height:88px}#heroImg{width:110px}.screen{padding:12px}}.pill{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:999px;background:#e8fff1;font-weight:900;color:#197b4d}.mapScreen{background:url('Asset/Sfondi/mappa_ecocity.png') center/cover no-repeat}.mapScreen .topbar{position:relative;z-index:2}#mapNodes{position:relative;height:calc(100vh - 120px);max-width:1180px;margin:18px auto;background:rgba(255,255,255,.18);border-radius:34px;box-shadow:inset 0 0 0 4px rgba(255,255,255,.4)}#mapNodes:before{content:'';position:absolute;inset:13% 10%;border-top:10px dashed rgba(255,226,87,.8);border-radius:50%;transform:rotate(-8deg)}.mapNode{position:absolute;transform:translate(-50%,-50%);width:190px;min-height:128px;border:0;border-radius:30px;padding:16px;background:rgba(255,255,255,.93);box-shadow:0 12px 0 #79bd7a,0 22px 35px rgba(0,0,0,.22);text-align:center;color:#12372a}.mapNode span{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#2bb673;color:#fff;font-size:24px;font-weight:900}.mapNode b,.mapNode small{display:block;margin-top:6px}.mapNode.locked{filter:grayscale(1);opacity:.72;box-shadow:0 12px 0 #888}.mapNode.done span{background:#ffb547}.mapNode.open{animation:pulse 1.6s infinite}@keyframes pulse{50%{transform:translate(-50%,-54%) scale(1.03)}}#missionProgress{position:absolute;right:22px;top:20px;border-radius:999px;background:rgba(255,255,255,.92);padding:10px 16px;font-size:22px;font-weight:900}#currentWaste{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%)}#currentWaste .waste{position:relative;width:190px;height:210px;display:flex;flex-direction:column;gap:8px}.waste strong{font-size:17px;text-align:center;line-height:1.1}.waste.selected{outline:5px solid #ffe15c}#wasteTray{position:absolute;left:210px;right:210px;bottom:18px;display:flex;gap:8px;justify-content:center;align-items:center}.miniWaste{width:52px;height:52px;border-radius:15px;background:rgba(255,255,255,.72);padding:5px;display:grid;place-items:center}.miniWaste img{max-width:100%;max-height:100%;object-fit:contain}.profileCard{max-width:980px;margin:18px auto;background:rgba(255,255,255,.93);border-radius:28px;padding:20px 24px;box-shadow:0 12px 28px rgba(0,0,0,.16);text-align:center}.profileCard h3{font-size:34px;margin:4px;color:#15935b}.bar.big{height:30px}.badgeRow{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}.badgeRow span{padding:12px 16px;border-radius:18px;background:#e6f7ed;font-weight:900}.modalBox p{font-size:18px}.modalActions .bigBtn{font-size:18px;padding:13px 18px}button.bin{border-width:4px;color:var(--dark)}@media(max-width:900px){.mapNode{width:150px;min-height:110px}.menuGrid{grid-template-columns:1fr}#wasteTray{left:120px;right:20px}.modalActions .bigBtn{font-size:16px}}
+
+.characterStrip{position:absolute;left:18px;top:18px;display:flex;gap:10px;align-items:flex-start;z-index:3}.charBubble{display:flex;align-items:center;gap:8px;max-width:430px;background:rgba(255,255,255,.93);border-radius:20px;padding:8px 12px;box-shadow:0 8px 20px rgba(0,0,0,.18)}.charBubble img{width:62px;height:62px;object-fit:contain}.charBubble b{display:block;color:#15935b}.charBubble span{font-size:14px;line-height:1.15}.bin.platform{background:rgba(255,247,220,.95);border-color:#ffb547}.realMission{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0;padding:12px 14px;background:#e8fff1;border-radius:16px;font-weight:800}.stamp{font-size:24px}.diplomaBox{margin-top:18px;padding:18px;border:4px dashed #ffb547;border-radius:22px;background:#fff7dc}.craftAction{margin-top:10px;padding:9px 12px;border:0;border-radius:14px;background:#2bb673;color:#fff;font-weight:900}.card.locked .craftAction{display:none}@media(max-width:900px){.characterStrip{position:static;margin:8px 0}.charBubble{max-width:none}.charBubble span{font-size:12px}}
+
+/* v4 functional convergence: characters are interactive/animated overlays; base layout sizes are not changed */
+.characterStrip{right:18px;left:18px;justify-content:space-between;pointer-events:none}.charBubble{pointer-events:auto;cursor:pointer;transition:transform .16s, filter .16s}.charBubble:hover{transform:translateY(-4px) scale(1.02)}.charBubble.active{outline:4px solid #ffe15c}.charBubble.good img{animation:charJump .6s ease}.charBubble.bad img{animation:charShake .45s ease}.charBubble.talk img{animation:charTalk .9s ease infinite}.charBubble.ricicloman{background:rgba(255,252,222,.94)}.charBubble.ecobubble{background:rgba(229,248,255,.94)}.charBubble.mrwaste{background:rgba(250,241,232,.94)}@keyframes charJump{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-16px) rotate(-4deg)}70%{transform:translateY(-4px) rotate(4deg)}}@keyframes charShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px) rotate(-4deg)}55%{transform:translateX(8px) rotate(4deg)}}@keyframes charTalk{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}.charPanel{position:absolute;left:18px;bottom:16px;z-index:4;max-width:440px;background:rgba(255,255,255,.95);border-radius:22px;padding:12px 14px;box-shadow:0 10px 24px rgba(0,0,0,.2);font-weight:800}.charPanel b{color:#15935b}.speechPop{animation:speechIn .22s ease}@keyframes speechIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.recycleCardApp{max-width:980px;margin:18px auto 60px;background:#f4faef;border-radius:28px;padding:18px;box-shadow:0 12px 28px rgba(0,0,0,.16)}.rcHeader{background:white;border:2px solid #d5e8c6;border-radius:28px;padding:14px;text-align:center}.rcHeader img{max-height:88px;max-width:100%;object-fit:contain}.rcHeader h3{font-size:30px;margin:6px;color:#1f8432}.rcLevel{display:inline-block;background:#eafade;border:2px solid #b0de8e;border-radius:22px;padding:8px 14px;color:#0c542a;font-weight:900}.zoneTitle{text-align:center;font-size:26px;color:#1f8432;font-weight:900;margin:18px 0 8px}.missionZone{margin:10px 0;padding:14px;border-radius:24px;border:2px solid #cae1be}.missionZone h4{margin:0;color:#1f8432;font-size:22px}.missionZone p{margin:4px 0;color:#466948}.slotRow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0}.slot{height:86px;border-radius:18px;border:2px solid #accEA1;background:rgba(255,255,255,.55);display:grid;place-items:center;position:relative}.slot.empty:after{content:'+';width:42px;height:42px;border-radius:14px;background:#1f8432;color:white;font-size:28px;font-weight:900;display:grid;place-items:center;box-shadow:0 5px 8px rgba(0,0,0,.18)}.slot img{max-width:100%;max-height:100%;object-fit:contain;animation:stampPop .28s ease}.stickerBtn{font-size:14px;padding:10px 12px;margin-top:4px}.legendRow{display:flex;align-items:center;gap:14px;margin:8px 0;padding:10px;border-radius:24px;border:2px solid #dcebd2}.legendRow img{width:72px;height:72px;object-fit:contain}.legendRow b{color:#1f8432}.diplomaApp{margin-top:14px;text-align:center;padding:16px;border:3px solid #ffcd38;border-radius:26px;background:#fffbe2;color:#5d4b1a}.stickerPicker{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stickerChoice{border:2px solid #1f8432;border-radius:22px;padding:10px;background:#fff;cursor:pointer;font-weight:900;text-align:center}.stickerChoice img{height:90px;max-width:100%;object-fit:contain}.stickerChoice:hover{transform:scale(1.03)}@keyframes stampPop{from{transform:scale(.2) rotate(-12deg);opacity:0}to{transform:scale(1);opacity:1}}@media(max-width:900px){.characterStrip{gap:4px}.charBubble{max-width:31%;padding:6px}.charBubble img{width:44px;height:44px}.charBubble span{display:none}.charPanel{left:10px;right:10px;max-width:none}.stickerPicker{grid-template-columns:1fr}.slot{height:64px}}
+/* v5 functional upgrade: no layout changes, only behavior feedback */
+.rewardCrafts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}.rewardCrafts div{background:#fff;border-radius:22px;padding:10px;box-shadow:0 8px 18px rgba(0,0,0,.14);animation:stampPop .35s ease}.rewardCrafts img{height:120px;max-width:100%;object-fit:contain}.hero-talk{animation:heroTalk .9s ease infinite}.hero-good{animation:heroCelebrate .55s ease}.hero-bad{animation:heroOops .45s ease}.craftAction{transition:transform .12s}.craftAction:hover{transform:scale(1.04)}@keyframes heroTalk{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes heroCelebrate{0%,100%{transform:scale(1)}45%{transform:scale(1.11) rotate(-4deg)}}@keyframes heroOops{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}50%{transform:translateX(8px)}}@media(max-width:900px){.rewardCrafts{grid-template-columns:1fr}.rewardCrafts img{height:90px}}
+
+
+/* V5.1 - correzione Mr Waste duplicato + personaggi più grandi senza modificare layout */
+#heroImg{width:190px;max-height:240px;}
+.charBubble img{width:78px;height:78px;}
+.charBubble.mrwaste img{width:82px;height:82px;}
+.charBubble.ricicloman img{width:78px;height:78px;}
+.charBubble.ecobubble img{width:76px;height:76px;}
+@media(max-width:800px){#heroImg{width:138px;max-height:176px}.charBubble img{width:56px;height:56px}.charBubble.mrwaste img{width:58px;height:58px}}
+
+/* V5.2 - rendering unico personaggi: il personaggio attivo resta nel layer principale, gli altri nella strip */
+
+/* V5.3 - piattaforma ecologica, privacy, modulo Recycle Card, diploma */
+.bin.platform{background:rgba(232,255,241,.95);border-color:#2bb673}
+.bin.platform img{height:84px}
+.privacyText{text-align:left;max-height:58vh;overflow:auto;padding:4px 8px;line-height:1.35}
+.privacyText h3{color:#15935b;margin-top:0}
+.checkLine{display:flex;align-items:flex-start;gap:10px;margin-top:14px;font-weight:900;background:#e8fff1;border-radius:14px;padding:12px}
+.checkLine input{width:22px;height:22px;flex:0 0 auto}
+.profileForm{display:grid;gap:12px;text-align:left}
+.profileForm label{font-weight:900;color:#12372a}
+.profileForm input{display:block;width:100%;margin-top:5px;border:2px solid #b8dfcb;border-radius:14px;padding:12px;font:inherit;background:white}
+.formHint{font-size:14px;background:#fffbe2;border-radius:14px;padding:10px;margin:0}
+.rcActions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.secondaryMini{background:#4aa3df!important;box-shadow:0 6px 0 #227ab3!important}
+.privacyOk,.privacyKo{display:inline-block;margin-top:6px;padding:6px 10px;border-radius:999px;font-weight:900}
+.privacyOk{background:#e8fff1;color:#197b4d}.privacyKo{background:#fff1da;color:#8d5800}
+.diplomaBtn{font-size:18px;margin-top:10px}.diplomaBtn:disabled{filter:grayscale(1);opacity:.45;cursor:not-allowed}
+@media print{body>*:not(.printOnly){display:none!important}}
+
+/* V5.4 - distribuzione icone missione e missione segreta */
+#mapNodes{background:rgba(255,255,255,.08);overflow:hidden}
+#mapNodes:before{display:none}.missionPin{position:absolute;transform:translate(-50%,-100%);width:62px;height:82px;border:0;background:transparent;z-index:2;cursor:pointer;filter:drop-shadow(0 8px 8px rgba(0,0,0,.25))}.missionPin span{display:grid;place-items:center;width:54px;height:54px;margin:auto;border-radius:50% 50% 50% 10%;transform:rotate(-45deg);background:#7bbd42;border:5px solid white;color:#fff;font-size:26px;font-weight:900}.missionPin span>*{transform:rotate(45deg)}.missionPin span{line-height:1}.missionPin span::first-letter{transform:rotate(45deg)}.missionPin span{font-family:'Arial',sans-serif}.missionPin.open{animation:pinPulse 1.6s infinite}.missionPin.done span{background:#ffb547}.missionPin.locked{opacity:.75;filter:grayscale(1) drop-shadow(0 8px 8px rgba(0,0,0,.25))}.missionPin.secretPin span{background:#31b6cf}.missionPin.secretPin.open span{background:#7d55c7}.mapNode.secretNode{background:rgba(255,255,255,.95);box-shadow:0 12px 0 #7d55c7,0 22px 35px rgba(0,0,0,.22)}.mapNode.secretNode span{background:#7d55c7}.mapNode.secretNode.locked span{background:#888}.mapNode.secretNode.done span{background:#ffb547}@keyframes pinPulse{50%{transform:translate(-50%,-104%) scale(1.06)}}
+
+/* V6 Step 1 - Privacy fullscreen all'avvio */
+.privacyGate{position:fixed;inset:0;z-index:9999;background:linear-gradient(180deg,rgba(216,248,219,.98),rgba(167,230,192,.98));display:flex;align-items:center;justify-content:center;padding:28px;backdrop-filter:blur(8px)}
+.privacyGateBox{width:min(860px,94vw);max-height:88vh;overflow:auto;background:rgba(255,255,255,.96);border-radius:34px;padding:28px 32px;box-shadow:0 24px 90px rgba(0,0,0,.28);border:4px solid rgba(43,182,115,.28)}
+.privacyGateHeader{display:flex;gap:18px;align-items:center;margin-bottom:12px}.privacyGateHeader img{width:86px;height:86px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.18))}.privacyGateHeader h2{margin:0;color:#15935b;font-size:38px;line-height:1}.privacyGateHeader p{margin:7px 0 0;color:#486b59;font-weight:800}.privacyGateBody{background:#f5fff8;border-radius:22px;padding:16px 18px;margin:14px 0;border:2px solid #d7f3e3}.privacyGateBody h3{margin-top:0;color:#15935b}.privacyGateBody p{line-height:1.45}.privacyGateActions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px}.privacyReadBtn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:18px;padding:12px 18px;background:#4aa3df;color:white;font-weight:900;box-shadow:0 6px 0 #227ab3}.privacyHomeBtn{margin-top:12px;width:100%;font-size:18px}.privacyText{max-height:52vh;overflow:auto;text-align:left}.privacyText p{line-height:1.45}.privacyGate.readOnly .privacyGateBox{width:min(780px,94vw)}
+
+/* V6 Step 2 - Disclaimer Recycle Card */
+.recycleDisclaimerGate{z-index:10001;}
+.recycleDisclaimerBox{border-color:#2bb673;}
+.recycleDisclaimerBox .privacyGateHeader img{background:#efffeb;border-radius:22px;padding:8px;object-fit:contain;}
+.recycleDisclaimerText h3{margin-top:0;color:#0b7f4f;}
+.recycleDisclaimerText .checkLine{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:14px;border-radius:16px;background:#fff8d8;font-weight:800;}
+.recycleDisclaimerText .checkLine input{margin-top:4px;transform:scale(1.25);}
+
+/* V6 Step 4 - Guest Mode Recycle Card */
+.guestInfo{margin-top:12px;padding:12px 14px;border-radius:16px;background:#fff8dd;border:2px solid rgba(255,190,65,.55);color:#4b3a12;line-height:1.35}
+.guestBadge{display:inline-block;margin-top:8px;background:#fff0d6!important;color:#704b00!important;border:1px solid rgba(255,170,0,.55)}
+.diplomaApp.guestLocked{filter:saturate(.9);background:linear-gradient(135deg,#fff8dd,#f4fbff)!important;border:2px dashed rgba(90,130,130,.35)}
+.diplomaApp.guestLocked .diplomaBtn{opacity:.55;cursor:not-allowed}
+.privacyGateActions .secondary{background:#ffcf63;color:#463000}
+
+/* V6 Step 5 - Diploma preview, stampa e PDF browser */
+.diplomaActions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.pdfHint{font-size:13px;color:#6a5a22;margin:8px 0 0!important;font-weight:800}
+.diplomaPreviewGate{z-index:10005;background:linear-gradient(180deg,rgba(247,252,238,.98),rgba(209,242,219,.98))}
+.diplomaPreviewBox{width:min(1120px,96vw);max-height:92vh}
+.diplomaFrame{width:100%;height:58vh;border:0;border-radius:20px;background:white;box-shadow:inset 0 0 0 2px #d7f3e3}
+.diplomaActions .bigBtn:disabled{filter:grayscale(1);opacity:.45;cursor:not-allowed}
+
+/* V6 Step 6 - Credits */
+.creditsBox{text-align:left;line-height:1.45}.creditsBox h3{font-size:28px;color:#15935b;margin:0 0 8px}.smallCredits{font-size:14px;background:#f4fff8;border-radius:14px;padding:10px;color:#486b59}.creditsGate{z-index:10006}.creditsGateBox{width:min(760px,94vw)}
+
+/* V6.1 - Fix missione segreta e Recycle Card bollini */
+.missionPin.secretRevealed,
+.mapNode.secretRevealed{
+  animation: secretReveal .7s ease both, pinPulse 1.6s infinite;
+}
+.mapNode.secretRevealed b{color:#6f3bc2;}
+@keyframes secretReveal{
+  from{opacity:0;transform:translate(-50%,-100%) scale(.2) rotate(-12deg)}
+  to{opacity:1;transform:translate(-50%,-100%) scale(1) rotate(0)}
+}
+.mapNode.secretRevealed{animation: secretNodeReveal .7s ease both;}
+@keyframes secretNodeReveal{
+  from{opacity:0;transform:translate(-50%,-50%) scale(.25)}
+  to{opacity:1;transform:translate(-50%,-50%) scale(1)}
+}
+
+.recycleCardApp .missionZone{position:relative;overflow:visible;padding-bottom:18px;}
+.recycleCardApp .slotRow{grid-template-columns:repeat(5,64px);justify-content:center;gap:12px;margin:12px auto 18px;max-width:420px;}
+.recycleCardApp .slot{width:64px;height:64px;border-radius:16px;box-sizing:border-box;overflow:hidden;}
+.recycleCardApp .slot.empty:after{width:30px;height:30px;border-radius:10px;font-size:20px;}
+.recycleCardApp .slot img{width:auto;max-width:50px;max-height:50px;object-fit:contain;display:block;}
+.recycleCardApp .stickerBtn{display:block;position:relative;z-index:2;margin:8px auto 0;max-width:240px;}
+.recycleCardApp .rcActions{position:relative;z-index:3;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px;}
+@media(max-width:900px){
+  .recycleCardApp .slotRow{grid-template-columns:repeat(5,52px);gap:8px;max-width:300px;}
+  .recycleCardApp .slot{width:52px;height:52px;}
+  .recycleCardApp .slot img{max-width:42px;max-height:42px;}
+}
+
+
+/* V6.2 - Scatolone Fabbricone progressivo */
+.craftCard{overflow:hidden;min-height:250px}
+.craftBadge{position:absolute;top:10px;right:10px;z-index:2;padding:6px 10px;border-radius:999px;background:#e8fff1;color:#197b4d;font-weight:900;font-size:13px;box-shadow:0 4px 10px rgba(0,0,0,.12)}
+.craftCard.locked .craftBadge{background:#eeeeee;color:#555}
+.craftCard.newBadge{animation:craftNewGlow 1.4s ease-in-out infinite}
+.craftCard.newBadge .craftBadge{background:#fff1b8;color:#7a5300}
+.craftCard.createdBadge .craftBadge{background:#dff7e9;color:#0d7b48}
+.craftImageWrap{height:134px;display:grid;place-items:center;margin-top:10px}
+.craftImageWrap img{height:128px;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.16))}
+.craftCard.locked .craftImageWrap{filter:grayscale(1);opacity:.58}
+.craftCard.locked .craftImageWrap:after{content:'🔒';position:absolute;font-size:44px;background:rgba(255,255,255,.78);width:76px;height:76px;border-radius:22px;display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.lockedAction{filter:grayscale(1);opacity:.65;cursor:not-allowed}
+.rewardCrafts small{display:block;margin-top:4px;color:#466948;font-weight:800}
+.rewardCrafts .specialReward{background:linear-gradient(135deg,#fff7dc,#dff7ff);outline:4px solid rgba(255,205,56,.45)}
+@keyframes craftNewGlow{50%{transform:translateY(-3px);box-shadow:0 18px 34px rgba(255,181,71,.36)}}
+
+/* V6.4 - Quiz tra missioni */
+.quizOverlay{position:fixed;inset:0;background:rgba(12,44,31,.62);backdrop-filter:blur(8px);z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;}
+.quizBox{width:min(620px,92vw);background:rgba(255,255,255,.97);border-radius:28px;box-shadow:0 24px 70px rgba(0,0,0,.28);padding:28px;text-align:center;border:4px solid rgba(62,190,126,.35);animation:quizPop .28s ease-out;}
+.quizTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:#16824a;font-weight:900;}
+.quizBox h2{margin:8px 0 6px;font-size:30px;color:#194b35;}
+.quizBox p{color:#3b6350;line-height:1.35;}
+.quizOptions{display:grid;gap:12px;margin:22px 0 10px;}
+.quizChoice{border:0;border-radius:18px;padding:16px 18px;background:linear-gradient(180deg,#fff7cf,#ffd86d);box-shadow:0 8px 0 rgba(190,140,24,.25);font-weight:900;font-size:18px;color:#3d4b20;cursor:pointer;transition:.16s transform,.16s filter;}
+.quizChoice:hover{transform:translateY(-2px) scale(1.02);filter:brightness(1.04);}
+.quizChoice.right{background:linear-gradient(180deg,#dbffe7,#62d48d);}
+.quizChoice.wrong{background:linear-gradient(180deg,#ffe0dc,#ff897b);}
+.quizChoice:disabled{cursor:default;}
+.quizFeedback{background:#e8f8ee;border-radius:18px;padding:14px;margin-top:16px;color:#235c3d;font-weight:800;}
+.quizResult .bigBtn{margin:8px;}
+@keyframes quizPop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}

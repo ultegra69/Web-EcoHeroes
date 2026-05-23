@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>EcoHeroes - Web PC</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Nasconde la voce Personalizza profilo senza rompere i pulsanti */
+.settings-profile,
+#personalizzaProfilo,
+[data-action="customize-profile"]{
+    display:none !important;
+}
+</style>
+
+</head>
+<body>
+<div id="app">
+  <section id="home" class="screen active">
+    <div class="heroPanel">
+      <img class="logoHero" src="Asset/Protagonisti/ricicloman.png" alt="Ricicloman">
+      <div><h1>EcoHeroes</h1><p>La sfida del riciclo</p><div id="playerSummary" class="pill"></div></div>
+    </div>
+    <div class="menuGrid">
+      <button id="playBtn" class="bigBtn">Gioca</button>
+      <button id="missionsBtn" class="bigBtn ghost">Missioni</button>
+      <button id="factoryBtn" class="bigBtn secondary">Scatolone Fabbricone</button>
+      <button id="passBtn" class="bigBtn secondary">Recycle Card</button>
+      <button id="settingsBtn" class="bigBtn ghost">Impostazioni</button>
+    </div>
+    <div class="progressBox"><b>Progressi</b><div id="progressText"></div><div class="bar"><span id="progressBar"></span></div></div>
+  </section>
+
+  <section id="map" class="screen mapScreen">
+    <header class="topbar"><button class="smallBtn" data-go="home">⌂ Home</button><div><b>Mappa EcoHeroes</b><small>Completa le missioni in sequenza per sbloccare nuove aree</small></div><div class="hud"><span>⭐ <b id="mapStars">0</b></span><span>XP <b id="mapXp">0</b></span></div></header>
+    <div id="mapNodes"></div>
+  </section>
+
+  <section id="game" class="screen">
+    <header class="topbar"><button class="smallBtn" data-go="map">← Mappa</button><div><b id="levelTitle"></b><small id="helperText"></small></div><div class="hud"><span>⭐ <b id="score">0</b></span><span>⏱ <b id="timer">60</b></span><span>❤️ <b id="lives">3</b></span></div></header>
+    <main id="playArea"><img id="heroImg" alt="hero"><div id="missionProgress"></div><div id="currentWaste"></div><div id="wasteTray"></div><div id="feedback"></div></main>
+    <footer id="bins"></footer>
+  </section>
+
+  <section id="factory" class="screen panelScreen"><button class="smallBtn" data-go="home">← Home</button><h2>Scatolone Fabbricone</h2><p>Trasforma il riciclo in idee creative. Ogni missione sblocca nuove creazioni.</p><div class="factoryHero"><img src="Asset/scatolone_fabbricone/Scatolone Fabbricone.png"></div><div id="craftGrid" class="cardGrid"></div></section>
+  <section id="pass" class="screen panelScreen"><button class="smallBtn" data-go="home">← Home</button><h2>Recycle Card</h2><div id="passPanel" class="profileCard"></div></section>
+  <section id="settings" class="screen panelScreen"><button class="smallBtn" data-go="home">← Home</button><h2>Impostazioni</h2><div class="rules"><p><b>Profilo EcoHero:</b> personalizza nome e scuola della Recycle Card.</p><p><b>Comandi PC:</b> mouse, touchpad o click: seleziona il rifiuto e poi clicca sul bidone.</p><p><b>Audio:</b> i feedback sonori sono generati dal browser durante reward, errore e completamento missione.</p><div class="modalActions"><button class="bigBtn ghost" id="resetBtn">Reset progressi</button></div></div></section>
+</div>
+<script src="data.js"></script><script src="game.js"></script>
+</body></html>
